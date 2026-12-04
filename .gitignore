@@ -33,3 +33,6 @@ xxl-ai-desk/*.local
 xxl-ai-desk/*.sqlite
 xxl-ai-desk/*.sqlite3
 xxl-ai-desk/data/
+
+
+.workbuddy
